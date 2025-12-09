@@ -1,0 +1,106 @@
+{
+  "last_updated": "2024-01-15 20:00",
+  "version": "1.0",
+  "channels": [
+    {
+      "id": 1,
+      "name": "TRT 1 HD",
+      "url": "http://trtcanlitv-lh.akamaihd.net/i/TRT1HD_1@181842/master.m3u8",
+      "category": "Haber",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/TRT_1_logo.svg/1200px-TRT_1_logo.svg.png",
+      "active": true,
+      "order": 1
+    },
+    {
+      "id": 2,
+      "name": "Star TV HD",
+      "url": "http://livetv.247tv.stream/hls/startvhd.m3u8",
+      "category": "Yerli",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Star_TV_logo.svg/1200px-Star_TV_logo.svg.png",
+      "active": true,
+      "order": 2
+    },
+    {
+      "id": 3,
+      "name": "Fox TV HD",
+      "url": "http://livetv.247tv.stream/hls/foxtvhd.m3u8",
+      "category": "Yerli",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fox_Turkey_logo.svg/1200px-Fox_Turkey_logo.svg.png",
+      "active": true,
+      "order": 3
+    },
+    {
+      "id": 4,
+      "name": "Show TV HD",
+      "url": "http://livetv.247tv.stream/hls/showtvhd.m3u8",
+      "category": "Yerli",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Show_TV_logo.svg/1200px-Show_TV_logo.svg.png",
+      "active": true,
+      "order": 4
+    },
+    {
+      "id": 5,
+      "name": "Kanal D HD",
+      "url": "http://livetv.247tv.stream/hls/kanaldhd.m3u8",
+      "category": "Yerli",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Kanal_D_logo.svg/1200px-Kanal_D_logo.svg.png",
+      "active": true,
+      "order": 5
+    },
+    {
+      "id": 6,
+      "name": "ATV HD",
+      "url": "http://livetv.247tv.stream/hls/atvhd.m3u8",
+      "category": "Yerli",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Atv_logo_2019.svg/1200px-Atv_logo_2019.svg.png",
+      "active": true,
+      "order": 6
+    },
+    {
+      "id": 7,
+      "name": "CNN Türk HD",
+      "url": "http://livetv.247tv.stream/hls/cnnturkhd.m3u8",
+      "category": "Haber",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/CNN_T%C3%BCrk_logo.svg/1200px-CNN_T%C3%BCrk_logo.svg.png",
+      "active": true,
+      "order": 7
+    },
+    {
+      "id": 8,
+      "name": "NTV HD",
+      "url": "http://livetv.247tv.stream/hls/ntvhd.m3u8",
+      "category": "Haber",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Ntv_logo.svg/1200px-Ntv_logo.svg.png",
+      "active": true,
+      "order": 8
+    },
+    {
+      "id": 9,
+      "name": "TRT Spor HD",
+      "url": "http://trtcanlitv-lh.akamaihd.net/i/TRTSPOR_1@181845/master.m3u8",
+      "category": "Spor",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/TRT_Spor_logo.svg/1200px-TRT_Spor_logo.svg.png",
+      "active": true,
+      "order": 9
+    },
+    {
+      "id": 10,
+      "name": "beIN Sports HD",
+      "url": "http://mn-nl.mncdn.com/blutv_fta/beyinsport1/beyinsport1.m3u8",
+      "category": "Spor",
+      "quality": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/BeIN_Sports_logo.svg/1200px-BeIN_Sports_logo.svg.png",
+      "active": true,
+      "order": 10
+    }
+  ]
+}
